@@ -9,6 +9,7 @@ STUB: fill TARGET_SECURITY_GROUP_IDS with the real sg-ids before deploying.
 TARGET_SECURITY_GROUP_IDS: list[str] = [
     "sg-0035a3a4aab535df9", # Kibana
     "sg-75a77e11", # web-qa-loadbalancer
+    "sg-0947831f6bee9ebef", # dante-qa lb
 ]
 
 # Whitelist: Slack user_id -> the Description on that person's SG ingress rules.
