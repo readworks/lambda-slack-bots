@@ -21,6 +21,7 @@ WHITELIST: dict[str, str] = {
     "UC5F7SVL4": "manjula",
     "U03GRHGURNJ": "paola",
     "U0574PE0EKZ": "liza",
+    "UQF5ZADG8": "becca",
 }
 
 # Restrict the command to a single Slack channel (defense-in-depth on top of the
